@@ -140,9 +140,69 @@ function process_dataset {
         cp "$EXECUTOR_LOG_FILE" "$RESULTS_DIR/executor.log"
     fi
 
-    sleep 10
+    drain_lambda_manager
     echo "Finished benchmark execution. Stopping the lambda manager..."
     stop_lambda_manager
+}
+
+
+function latest_open_requests {
+    local metrics_file="$ARGO_HOME/lambda-manager/manager_metrics/metrics.log"
+
+    python3 - "$metrics_file" <<'PY'
+import json
+import sys
+
+try:
+    with open(sys.argv[1], encoding="utf-8") as handle:
+        lines = handle.readlines()
+    for raw_line in reversed(lines):
+        line = raw_line.strip().rstrip(",")
+        if not line or line in {"[", "]"}:
+            continue
+        record = json.loads(line)
+        print(record["open_requests"])
+        break
+    else:
+        print("unknown")
+except (OSError, json.JSONDecodeError, KeyError):
+    print("unknown")
+PY
+}
+
+
+function drain_lambda_manager {
+    local timeout_seconds="${POST_TRACE_DRAIN_TIMEOUT_SECONDS:-30}"
+    local poll_seconds="${POST_TRACE_DRAIN_POLL_SECONDS:-1}"
+    local deadline=$((SECONDS + timeout_seconds))
+    local open_requests
+    local zero_samples=0
+    local status="timed_out"
+
+    echo "Draining Lambda Manager requests for up to ${timeout_seconds}s."
+    while (( SECONDS < deadline )); do
+        open_requests="$(latest_open_requests)"
+        if [[ "$open_requests" =~ ^[0-9]+$ ]] && (( open_requests == 0 )); then
+            zero_samples=$((zero_samples + 1))
+            if (( zero_samples == 2 )); then
+                status="drained"
+                break
+            fi
+        else
+            zero_samples=0
+        fi
+        sleep "$poll_seconds"
+    done
+
+    local elapsed_seconds=$((timeout_seconds - (deadline - SECONDS)))
+    local record="status=$status elapsed_seconds=$elapsed_seconds open_requests=$open_requests"
+    echo "Post-trace drain: $record"
+    if [[ -n "$RESULTS_DIR" ]]; then
+        printf '%s\n' "$record" > "$RESULTS_DIR/post-trace-drain.txt"
+    fi
+    if [[ "$status" != "drained" ]]; then
+        echo "WARNING: Lambda Manager still had pending or unavailable request metrics at drain timeout." >&2
+    fi
 }
 
 

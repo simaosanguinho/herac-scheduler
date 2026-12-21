@@ -61,7 +61,7 @@ public class ExecutorConfiguration {
     }
 
     private String getInvocationCollocation(String executionMode) {
-        if ("hy".equals(executionMode) || "hy-sf".equals(executionMode) || "hy-fc".equals(executionMode) || "kn".equals(executionMode) || "he".equals(executionMode)) {
+        if ("hy".equals(executionMode) || "hy-sf".equals(executionMode) || "hy-fc".equals(executionMode) || "kn".equals(executionMode) || "he".equals(executionMode) || "ow".equals(executionMode)) {
             return "true";
         }
         return "false";
