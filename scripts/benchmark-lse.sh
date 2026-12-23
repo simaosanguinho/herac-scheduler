@@ -31,7 +31,9 @@ echo "Running the large scale experiment locally."
 LAMBDA_MANAGER_ADDRESS="$LOCAL_LAMBDA_MANAGER_HOST:$LAMBDA_MANAGER_PORT"
 
 WORKER_COUNT=300
-FIRST_PORT=60010
+# Must match FAKE_WORKER_FIRST_PORT in azure-dataset's Environment.java. Kept above the default
+# ephemeral port range (32768-60999) so that outgoing connections cannot take these ports.
+FIRST_PORT=61010
 
 
 function append_prereq_issue {
@@ -258,7 +260,11 @@ start_lambda_manager $LAMBDA_MANAGER_CONFIGURATION $LAMBDA_MANAGER_VARIABLES
 
 # Spawn fake workers
 if [[ "$EXECUTOR_TYPE" = "--multi" ]]; then
-    bash $(DIR)/../fake-worker/deploy-swarm.sh $WORKER_COUNT $FIRST_PORT
+    if ! bash $(DIR)/../fake-worker/deploy-swarm.sh $WORKER_COUNT $FIRST_PORT; then
+        echo "Fake workers failed to start. Stopping the lambda manager and aborting." >&2
+        stop_lambda_manager
+        exit 1
+    fi
 fi
 
 # To ensure that the LM process and fake workers are started up properly

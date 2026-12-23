@@ -9,6 +9,12 @@ import java.util.concurrent.ConcurrentHashMap;
 public class SingleFunctionMemoryManager implements AbstractMemoryManager {
 
     private final Map<String, Function> functions;
+    /**
+     * Number of VMs used by all functions. Updated when a request starts or finishes, so that
+     * checking a worker does not have to iterate over all its functions. Like the network code
+     * that delivers responses, this assumes a single-threaded execution.
+     */
+    private int totalVMs;
 
     public SingleFunctionMemoryManager() {
         functions = new ConcurrentHashMap<>();
@@ -16,13 +22,18 @@ public class SingleFunctionMemoryManager implements AbstractMemoryManager {
 
     @Override
     public void startRequest(String ownerName, String functionName, int memory) {
-        functions.computeIfAbsent(functionName, k -> new Function(functionName, memory));
-        functions.get(functionName).addInvocation();
+        Function f = functions.computeIfAbsent(functionName, k -> new Function(functionName, memory));
+        totalVMs -= countVMs(f);
+        f.addInvocation();
+        totalVMs += countVMs(f);
     }
 
     @Override
     public void finishRequest(String ownerName, String functionName) {
-        functions.get(functionName).removeInvocation();
+        Function f = functions.get(functionName);
+        totalVMs -= countVMs(f);
+        f.removeInvocation();
+        totalVMs += countVMs(f);
     }
 
     @Override
@@ -46,14 +57,12 @@ public class SingleFunctionMemoryManager implements AbstractMemoryManager {
 
     @Override
     public int getCurrentMemoryConsumption() {
-        int totalVMs = 0;
-        for (Function f : functions.values()) {
-            int cinv = f.getInvocations();
-            if (cinv > 0) {
-                // Adapted from https://stackoverflow.com/a/21830188
-                totalVMs += ((f.memory * cinv) + Environment.VM_MEMORY - 1) / Environment.VM_MEMORY;
-            }
-        }
         return totalVMs * Environment.VM_MEMORY;
+    }
+
+    private static int countVMs(Function f) {
+        int cinv = f.getInvocations();
+        // Adapted from https://stackoverflow.com/a/21830188
+        return cinv > 0 ? ((f.memory * cinv) + Environment.VM_MEMORY - 1) / Environment.VM_MEMORY : 0;
     }
 }
