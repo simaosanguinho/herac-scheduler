@@ -155,6 +155,15 @@
     "memory"  : 256,
     "duration" : 15
   },
+  "pyus" : {
+    "language" : "python",
+    "benchmarkName" : "pyus",
+    "code" : "{{ARGO_HOME}}/benchmarks/src/python/cr-uploader-s3/init.json",
+    "entryPoint" : "main",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "memory"  : 256,
+    "duration" : 150
+  },
 
 
 
@@ -193,5 +202,14 @@
     "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
     "memory"  : 256,
     "duration" : 9
+  },
+  "jsus" : {
+    "language" : "javascript",
+    "benchmarkName" : "jsus",
+    "code" : "{{ARGO_HOME}}/benchmarks/src/javascript/cr-uploader-s3/init.json",
+    "entryPoint" : "main",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "memory"  : 256,
+    "duration" : 149
   }
 }

@@ -221,6 +221,19 @@
     "outputBufferSize" : 1572864,
     "scratchSize" : 11534336
   },
+  "pyus" : {
+    "language" : "python",
+    "benchmarkName" : "pyus",
+    "code" : "http://172.18.0.1:8000/apps/uploader_s3_guest.aot",
+    "entryPoint" : "run",
+    "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"}}",
+    "memory"  : 256,
+    "duration" : 34,
+    "heapSize" : 6291456,
+    "inputBufferSize" : 1638400,
+    "outputBufferSize" : 1572864,
+    "scratchSize" : 11534336
+  },
 
   "jshw" : {
     "language" : "javascript",
@@ -269,6 +282,19 @@
     "payload" : "{\"download_url\":\"http://172.18.0.1:8000/new.mp4\",\"upload_url\":\"http://172.18.0.1:9696/upload\",\"file_size\":2097152}",
     "memory"  : 256,
     "duration" : 35,
+    "heapSize" : 6291456,
+    "inputBufferSize" : 1638400,
+    "outputBufferSize" : 1572864,
+    "scratchSize" : 11534336
+  },
+  "jsus" : {
+    "language" : "javascript",
+    "benchmarkName" : "jsus",
+    "code" : "http://172.18.0.1:8000/apps/uploader_s3_guest.aot",
+    "entryPoint" : "run",
+    "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"}}",
+    "memory"  : 256,
+    "duration" : 34,
     "heapSize" : 6291456,
     "inputBufferSize" : 1638400,
     "outputBufferSize" : 1572864,
