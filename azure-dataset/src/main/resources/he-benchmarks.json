@@ -130,6 +130,19 @@
     "outputBufferSize" : 8192,
     "scratchSize" : 318357504
   },
+  "pyds" : {
+    "language" : "python",
+    "benchmarkName" : "pyds",
+    "code" : "http://172.18.0.1:8000/apps/dna_s3_guest.aot",
+    "entryPoint" : "run",
+    "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"504.dna-visualisation-0-input\",\"output\":\"504.dna-visualisation-0-output\"},\"object\":{\"key\":\"bacillus_subtilis.fasta\"}}",
+    "memory"  : 2560,
+    "duration" : 6700,
+    "heapSize" : 1073741824,
+    "inputBufferSize" : 8388608,
+    "outputBufferSize" : 167772160,
+    "scratchSize" : 1610612736
+  },
   "pydh" : {
     "language" : "python",
     "benchmarkName" : "pydh",
