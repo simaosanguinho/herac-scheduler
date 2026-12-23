@@ -16,8 +16,8 @@ import java.util.Set;
 public class Server {
 
     // We need separate read/write buffers as we can write responses while reading requests.
-    private static final ByteBuffer readBuffer = ByteBuffer.allocate(512);
-    private static final ByteBuffer writeBuffer = ByteBuffer.allocate(512);
+    private static final ByteBuffer readBuffer = ByteBuffer.allocate(8192);
+    private static final ByteBuffer writeBuffer = ByteBuffer.allocate(8192);
 
     public static void main(String[] args) throws IOException {
         int port = 5454;
