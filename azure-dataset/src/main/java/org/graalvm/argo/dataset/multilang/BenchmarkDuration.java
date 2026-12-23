@@ -23,12 +23,14 @@ public class BenchmarkDuration {
         addBenchmark(FunctionLanguage.PYTHON, "pyms", 12);
         addBenchmark(FunctionLanguage.PYTHON, "pybf", 10);
         addBenchmark(FunctionLanguage.PYTHON, "pypr", 12);
-        addBenchmark(FunctionLanguage.PYTHON, "pydn", 32);
+        // addBenchmark(FunctionLanguage.PYTHON, "pydn", 32);
         addBenchmark(FunctionLanguage.PYTHON, "pydh", 14);
-        addBenchmark(FunctionLanguage.PYTHON, "pyco", 61);
+        // addBenchmark(FunctionLanguage.PYTHON, "pyco", 61);
+        addBenchmark(FunctionLanguage.PYTHON, "pycs", 246);
         addBenchmark(FunctionLanguage.PYTHON, "pyth", 21);
         addBenchmark(FunctionLanguage.PYTHON, "pyvp", 3052);
         addBenchmark(FunctionLanguage.PYTHON, "pyup", 17);
+        addBenchmark(FunctionLanguage.PYTHON, "pyds", 13391);
 
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jshw", 5);
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jsdh", 5);
