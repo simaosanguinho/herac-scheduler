@@ -122,7 +122,7 @@
     "benchmarkName" : "pydn",
     "code" : "http://172.18.0.1:8000/apps/dna_guest.aot",
     "entryPoint" : "run",
-    "payload" : "{\"fasta_url\":\"http://172.18.0.1:8000/bacillus_subtilis.fasta\"}",
+    "payload" : "{\"url\":\"http://172.18.0.1:8000/bacillus_subtilis.fasta\"}",
     "memory"  : 1024,
     "duration" : 1650,
     "heapSize" : 3401728,
