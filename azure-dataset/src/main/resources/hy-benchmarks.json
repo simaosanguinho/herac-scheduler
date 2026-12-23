@@ -107,6 +107,17 @@
     "hydraSandbox" : "isolate",
     "svmId" : "9"
   },
+  "pyds" : {
+    "language" : "python",
+    "benchmarkName" : "pyds",
+    "code" : "http://172.18.0.1:8000/apps/hy-py-dna-s3.so",
+    "entryPoint" : "com.dnas3.DNAS3",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"504.dna-visualisation-0-input\",\"output\":\"504.dna-visualisation-0-output\"},\"object\":{\"key\":\"bacillus_subtilis.fasta\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "memory"  : 256,
+    "duration" : 27,
+    "hydraSandbox" : "isolate",
+    "svmId" : "15"
+  },
   "pydh" : {
     "language" : "python",
     "benchmarkName" : "pydh",
