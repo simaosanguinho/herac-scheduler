@@ -119,6 +119,15 @@
     "memory"  : 256,
     "duration" : 61
   },
+  "pycs" : {
+    "language" : "python",
+    "benchmarkName" : "pycs",
+    "code" : "{{ARGO_HOME}}/benchmarks/src/python/cr-compression-s3/init.json",
+    "entryPoint" : "main",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"311.compression-0-input\",\"output\":\"311.compression-0-output\"},\"object\":{\"key\":\"video.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "memory"  : 256,
+    "duration" : 246
+  },
   "pyth" : {
     "language" : "python",
     "benchmarkName" : "pyth",

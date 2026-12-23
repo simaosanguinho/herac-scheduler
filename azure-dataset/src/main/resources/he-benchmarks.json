@@ -169,6 +169,19 @@
     "outputBufferSize" : 8192,
     "scratchSize" : 24117248
   },
+  "pycs" : {
+    "language" : "python",
+    "benchmarkName" : "pycs",
+    "code" : "http://172.18.0.1:8000/apps/compression_s3_guest.aot",
+    "entryPoint" : "run",
+    "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"311.compression-0-input\",\"output\":\"311.compression-0-output\"},\"object\":{\"key\":\"video.mp4\"},\"input_size\":2097152}",
+    "memory"  : 256,
+    "duration" : 123,
+    "heapSize" : 16777216,
+    "inputBufferSize" : 10485760,
+    "outputBufferSize" : 2097152,
+    "scratchSize" : 104857600
+  },
   "pyth" : {
     "language" : "python",
     "benchmarkName" : "pyth",
