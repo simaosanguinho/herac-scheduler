@@ -30,7 +30,7 @@
     "benchmarkName" : "jvcl",
     "code" : "http://172.18.0.1:8000/apps/classify_guest.aot",
     "entryPoint" : "run",
-    "payload" : "{\"model_url\":\"http://172.18.0.1:8000/resnet50.onnx\",\"labels_url\":\"http://172.18.0.1:8000/imagenet_comp_graph_label_strings.txt\",\"image_url\":\"http://172.18.0.1:8000/eagle.jpg\"}",
+    "payload" : "{\"model_url\":\"http://172.18.0.1:8000/resnet50.onnx\",\"labels_url\":\"http://172.18.0.1:8000/resnet_labels.txt\",\"image_url\":\"http://172.18.0.1:8000/eagle.jpg\"}",
     "memory"  : 2048,
     "duration" : 3540,
     "heapSize" : 133910528,
