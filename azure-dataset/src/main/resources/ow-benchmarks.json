@@ -92,6 +92,15 @@
     "memory"  : 512,
     "duration" : 27
   },
+  "pyds" : {
+    "language" : "python",
+    "benchmarkName" : "pyds",
+    "code" : "{{ARGO_HOME}}/benchmarks/src/python/cr-dna-s3/init.json",
+    "entryPoint" : "main",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"504.dna-visualisation-0-input\",\"output\":\"504.dna-visualisation-0-output\"},\"object\":{\"key\":\"bacillus_subtilis.fasta\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "memory"  : 2048,
+    "duration" : 13391
+  },
   "pydh" : {
     "language" : "python",
     "benchmarkName" : "pydh",
