@@ -29,13 +29,15 @@ public class BenchmarkDuration {
         addBenchmark(FunctionLanguage.PYTHON, "pycs", 246);
         addBenchmark(FunctionLanguage.PYTHON, "pyth", 21);
         addBenchmark(FunctionLanguage.PYTHON, "pyvp", 3052);
-        addBenchmark(FunctionLanguage.PYTHON, "pyup", 17);
+        // addBenchmark(FunctionLanguage.PYTHON, "pyup", 17);
         addBenchmark(FunctionLanguage.PYTHON, "pyds", 13391);
 
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jshw", 5);
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jsdh", 5);
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jsth", 25);
-        addBenchmark(FunctionLanguage.JAVASCRIPT, "jsup", 10);
+        addBenchmark(FunctionLanguage.PYTHON, "pyus", 150);
+        addBenchmark(FunctionLanguage.JAVASCRIPT, "jsus", 149);
+        // addBenchmark(FunctionLanguage.JAVASCRIPT, "jsup", 10);
     }
 
     private static void addBenchmark(FunctionLanguage language, String name, int duration) {
