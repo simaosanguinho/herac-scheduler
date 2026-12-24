@@ -10,7 +10,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 211840,
     "outputBufferSize" : 8192,
-    "scratchSize" : 2097152
+    "scratchSize" : 2097152,
+    "poolBudgetMib" : 48
   },
   "jvfh" : {
     "language" : "java",
@@ -23,7 +24,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 211840,
     "outputBufferSize" : 8192,
-    "scratchSize" : 2097152
+    "scratchSize" : 2097152,
+    "poolBudgetMib" : 48
   },
   "jvcl" : {
     "language" : "java",
@@ -36,7 +38,8 @@
     "heapSize" : 133910528,
     "inputBufferSize" : 47651776,
     "outputBufferSize" : 8192,
-    "scratchSize" : 569200640
+    "scratchSize" : 569200640,
+    "poolBudgetMib" : 432
   },
   "jvhr" : {
     "language" : "java",
@@ -49,7 +52,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 211840,
     "outputBufferSize" : 8192,
-    "scratchSize" : 2097152
+    "scratchSize" : 2097152,
+    "poolBudgetMib" : 48
   },
   "jvvp" : {
     "language" : "java",
@@ -62,7 +66,8 @@
     "heapSize" : 536870912,
     "inputBufferSize" : 64732184,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 1073741824
+    "scratchSize" : 1073741824,
+    "poolBudgetMib" : 96
   },
 
   "pyhw" : {
@@ -76,7 +81,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 211840,
     "outputBufferSize" : 8192,
-    "scratchSize" : 2097152
+    "scratchSize" : 2097152,
+    "poolBudgetMib" : 48
   },
   "pyms" : {
     "language" : "python",
@@ -89,7 +95,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 325632,
     "outputBufferSize" : 8192,
-    "scratchSize" : 45449216
+    "scratchSize" : 45449216,
+    "poolBudgetMib" : 48
   },
   "pybf" : {
     "language" : "python",
@@ -102,7 +109,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 260608,
     "outputBufferSize" : 8192,
-    "scratchSize" : 18153472
+    "scratchSize" : 18153472,
+    "poolBudgetMib" : 48
   },
   "pypr" : {
     "language" : "python",
@@ -115,7 +123,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 260608,
     "outputBufferSize" : 8192,
-    "scratchSize" : 23773184
+    "scratchSize" : 23773184,
+    "poolBudgetMib" : 48
   },
   "pydn" : {
     "language" : "python",
@@ -128,7 +137,8 @@
     "heapSize" : 3401728,
     "inputBufferSize" : 2146304,
     "outputBufferSize" : 8192,
-    "scratchSize" : 318357504
+    "scratchSize" : 318357504,
+    "poolBudgetMib" : 368
   },
   "pyds" : {
     "language" : "python",
@@ -141,7 +151,8 @@
     "heapSize" : 1073741824,
     "inputBufferSize" : 8388608,
     "outputBufferSize" : 167772160,
-    "scratchSize" : 1610612736
+    "scratchSize" : 1610612736,
+    "poolBudgetMib" : 368
   },
   "pydh" : {
     "language" : "python",
@@ -154,7 +165,8 @@
     "heapSize" : 16746496,
     "inputBufferSize" : 5182366,
     "outputBufferSize" : 8192,
-    "scratchSize" : 174993408
+    "scratchSize" : 174993408,
+    "poolBudgetMib" : 208
   },
   "pyco" : {
     "language" : "python",
@@ -167,7 +179,8 @@
     "heapSize" : 8273920,
     "inputBufferSize" : 2189140,
     "outputBufferSize" : 8192,
-    "scratchSize" : 24117248
+    "scratchSize" : 24117248,
+    "poolBudgetMib" : 64
   },
   "pycs" : {
     "language" : "python",
@@ -180,7 +193,8 @@
     "heapSize" : 16777216,
     "inputBufferSize" : 10485760,
     "outputBufferSize" : 2097152,
-    "scratchSize" : 104857600
+    "scratchSize" : 104857600,
+    "poolBudgetMib" : 64
   },
   "pyth" : {
     "language" : "python",
@@ -193,7 +207,8 @@
     "heapSize" : 3481600,
     "inputBufferSize" : 1906432,
     "outputBufferSize" : 8192,
-    "scratchSize" : 8585216
+    "scratchSize" : 8585216,
+    "poolBudgetMib" : 48
   },
   "pyvp" : {
     "language" : "python",
@@ -206,7 +221,8 @@
     "heapSize" : 536870912,
     "inputBufferSize" : 64732184,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 1073741824
+    "scratchSize" : 1073741824,
+    "poolBudgetMib" : 96
   },
   "pyup" : {
     "language" : "python",
@@ -219,7 +235,8 @@
     "heapSize" : 6291456,
     "inputBufferSize" : 1638400,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 11534336
+    "scratchSize" : 11534336,
+    "poolBudgetMib" : 48
   },
   "pyus" : {
     "language" : "python",
@@ -232,7 +249,8 @@
     "heapSize" : 6291456,
     "inputBufferSize" : 1638400,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 11534336
+    "scratchSize" : 11534336,
+    "poolBudgetMib" : 48
   },
 
   "jshw" : {
@@ -246,7 +264,8 @@
     "heapSize" : 1048576,
     "inputBufferSize" : 211840,
     "outputBufferSize" : 8192,
-    "scratchSize" : 2097152
+    "scratchSize" : 2097152,
+    "poolBudgetMib" : 48
   },
   "jsdh" : {
     "language" : "javascript",
@@ -259,7 +278,8 @@
     "heapSize" : 16746496,
     "inputBufferSize" : 5182366,
     "outputBufferSize" : 8192,
-    "scratchSize" : 174993408
+    "scratchSize" : 174993408,
+    "poolBudgetMib" : 208
   },
   "jsth" : {
     "language" : "javascript",
@@ -272,7 +292,8 @@
     "heapSize" : 3481600,
     "inputBufferSize" : 1906432,
     "outputBufferSize" : 8192,
-    "scratchSize" : 8585216
+    "scratchSize" : 8585216,
+    "poolBudgetMib" : 48
   },
   "jsup" : {
     "language" : "javascript",
@@ -285,7 +306,8 @@
     "heapSize" : 6291456,
     "inputBufferSize" : 1638400,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 11534336
+    "scratchSize" : 11534336,
+    "poolBudgetMib" : 48
   },
   "jsus" : {
     "language" : "javascript",
@@ -298,6 +320,7 @@
     "heapSize" : 6291456,
     "inputBufferSize" : 1638400,
     "outputBufferSize" : 1572864,
-    "scratchSize" : 11534336
+    "scratchSize" : 11534336,
+    "poolBudgetMib" : 48
   }
 }

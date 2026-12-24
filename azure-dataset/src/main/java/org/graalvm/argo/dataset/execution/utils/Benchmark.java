@@ -17,6 +17,7 @@ public class Benchmark {
     public Long inputBufferSize;
     public Long outputBufferSize;
     public Long scratchSize;
+    public Long poolBudgetMib;
 
     @Override
     public String toString() {
@@ -34,6 +35,7 @@ public class Benchmark {
                 ", inputBufferSize=" + inputBufferSize +
                 ", outputBufferSize=" + outputBufferSize +
                 ", scratchSize=" + scratchSize +
+                ", poolBudgetMib=" + poolBudgetMib +
                 '}';
     }
 }

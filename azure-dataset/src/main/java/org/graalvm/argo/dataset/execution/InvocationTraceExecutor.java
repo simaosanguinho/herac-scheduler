@@ -165,6 +165,9 @@ public class InvocationTraceExecutor {
             if (benchmarkConfig.outputBufferSize != null) {
                 message = message + " function_output_buffer_size=" + benchmarkConfig.outputBufferSize;
             }
+            if (benchmarkConfig.poolBudgetMib != null) {
+                message = message + " function_pool_budget_mib=" + benchmarkConfig.poolBudgetMib;
+            }
         }
         // Append path to the function as payload in ''.
         message = message + " '" + benchmarkConfig.code + "'";
