@@ -201,7 +201,7 @@
     "benchmarkName" : "pyth",
     "code" : "http://172.18.0.1:8000/apps/thumbnailer_guest.aot",
     "entryPoint" : "run",
-    "payload" : "{\"download_url\":\"http://172.18.0.1:8000/new.mp4\",\"upload_url\":\"http://172.18.0.1:9696/upload\",\"file_size\":2097152}",
+    "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
     "memory"  : 256,
     "duration" : 44,
     "heapSize" : 3481600,
