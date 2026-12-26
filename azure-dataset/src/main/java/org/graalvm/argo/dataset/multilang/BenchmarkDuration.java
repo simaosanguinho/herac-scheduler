@@ -26,7 +26,7 @@ public class BenchmarkDuration {
         // addBenchmark(FunctionLanguage.PYTHON, "pydn", 32);
         addBenchmark(FunctionLanguage.PYTHON, "pydh", 14);
         // addBenchmark(FunctionLanguage.PYTHON, "pyco", 61);
-        addBenchmark(FunctionLanguage.PYTHON, "pycs", 246);
+        addBenchmark(FunctionLanguage.PYTHON, "pycs", 815);
         addBenchmark(FunctionLanguage.PYTHON, "pyth", 21);
         addBenchmark(FunctionLanguage.PYTHON, "pyvp", 3052);
         // addBenchmark(FunctionLanguage.PYTHON, "pyup", 17);
@@ -35,8 +35,8 @@ public class BenchmarkDuration {
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jshw", 5);
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jsdh", 5);
         addBenchmark(FunctionLanguage.JAVASCRIPT, "jsth", 25);
-        addBenchmark(FunctionLanguage.PYTHON, "pyus", 150);
-        addBenchmark(FunctionLanguage.JAVASCRIPT, "jsus", 149);
+        addBenchmark(FunctionLanguage.PYTHON, "pyus", 300);
+        addBenchmark(FunctionLanguage.JAVASCRIPT, "jsus", 320);
         // addBenchmark(FunctionLanguage.JAVASCRIPT, "jsup", 10);
     }
 

@@ -44,7 +44,7 @@
     "benchmarkName" : "jvvp",
     "code" : "http://172.18.0.1:8000/apps/hy-jv-video-processing.so",
     "entryPoint" : "com.videoprocessing.VideoProcessing",
-    "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
+    "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"watermark\":\"http://172.18.0.1:8000/watermark.jpg\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
     "memory"  : 2048,
     "duration" : 25175,
     "hydraSandbox" : "isolate"
@@ -145,9 +145,9 @@
     "benchmarkName" : "pycs",
     "code" : "http://172.18.0.1:8000/apps/hy-py-compression-s3.so",
     "entryPoint" : "com.compressions3.CompressionS3",
-    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"311.compression-0-input\",\"output\":\"311.compression-0-output\"},\"object\":{\"key\":\"video.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"311.compression-0-input\",\"output\":\"311.compression-0-output\"},\"object\":{\"key\":\"video_x10m.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
-    "duration" : 340,
+    "duration" : 815,
     "hydraSandbox" : "isolate",
     "svmId" : "16"
   },
@@ -167,7 +167,7 @@
     "benchmarkName" : "pyvp",
     "code" : "http://172.18.0.1:8000/apps/hy-py-video-processing.so",
     "entryPoint" : "com.videoprocessing.VideoProcessing",
-    "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
+    "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"watermark\":\"http://172.18.0.1:8000/watermark.jpg\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
     "memory"  : 2048,
     "duration" : 3052,
     "hydraSandbox" : "isolate",
@@ -189,9 +189,9 @@
     "benchmarkName" : "pyus",
     "code" : "http://172.18.0.1:8000/apps/hy-py-uploader-s3.so",
     "entryPoint" : "com.uploaders3.UploaderS3",
-    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"1.4.0.zip\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
-    "duration" : 124,
+    "duration" : 300,
     "hydraSandbox" : "isolate",
     "svmId" : "17"
   },
@@ -247,9 +247,9 @@
     "benchmarkName" : "jsus",
     "code" : "http://172.18.0.1:8000/apps/hy-js-uploader-s3.so",
     "entryPoint" : "com.uploaders3.UploaderS3",
-    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"new.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
+    "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"1.4.0.zip\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
-    "duration" : 46,
+    "duration" : 320,
     "hydraSandbox" : "isolate",
     "svmId" : "18"
   }
