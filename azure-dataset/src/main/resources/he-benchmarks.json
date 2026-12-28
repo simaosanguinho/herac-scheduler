@@ -148,10 +148,10 @@
     "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"504.dna-visualisation-0-input\",\"output\":\"504.dna-visualisation-0-output\"},\"object\":{\"key\":\"bacillus_subtilis.fasta\"}}",
     "memory"  : 2560,
     "duration" : 8351,
-    "heapSize" : 1073741824,
+    "heapSize" : 805306368,
     "inputBufferSize" : 8388608,
     "outputBufferSize" : 167772160,
-    "scratchSize" : 1610612736,
+    "scratchSize" : 1073741824,
     "poolBudgetMib" : 368
   },
   "pydh" : {
@@ -193,7 +193,7 @@
     "heapSize" : 33554432,
     "inputBufferSize" : 12582912,
     "outputBufferSize" : 12582912,
-    "scratchSize" : 104857600,
+    "scratchSize" : 83886080,
     "poolBudgetMib" : 64
   },
   "pyth" : {
@@ -246,10 +246,10 @@
     "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"1.4.0.zip\"}}",
     "memory"  : 256,
     "duration" : 295,
-    "heapSize" : 33554432,
+    "heapSize" : 25165824,
     "inputBufferSize" : 10485760,
     "outputBufferSize" : 10485760,
-    "scratchSize" : 67108864,
+    "scratchSize" : 50331648,
     "poolBudgetMib" : 48
   },
 
@@ -317,10 +317,10 @@
     "payload" : "{\"bucket\":{\"bucket\":\"sebs-benchmarks-local\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"1.4.0.zip\"}}",
     "memory"  : 256,
     "duration" : 295,
-    "heapSize" : 33554432,
+    "heapSize" : 25165824,
     "inputBufferSize" : 10485760,
     "outputBufferSize" : 10485760,
-    "scratchSize" : 67108864,
+    "scratchSize" : 50331648,
     "poolBudgetMib" : 48
   }
 }
