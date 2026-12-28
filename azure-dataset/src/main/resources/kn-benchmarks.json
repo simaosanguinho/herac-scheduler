@@ -192,7 +192,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 512,
-      "duration" : 25
+      "duration" : 34
     },
     "jsup" : {
       "language" : "javascript",
