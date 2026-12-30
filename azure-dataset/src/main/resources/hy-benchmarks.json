@@ -115,7 +115,7 @@
     "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"504.dna-visualisation-0-input\",\"output\":\"504.dna-visualisation-0-output\"},\"object\":{\"key\":\"bacillus_subtilis.fasta\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
     "duration" : 32327,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "15"
   },
   "pydh" : {
@@ -126,7 +126,7 @@
     "payload" : "{\"url\":\"http://172.18.0.1:8000/template.html\",\"username\":\"rbruno\",\"nsize\":\"10\"}",
     "memory"  : 256,
     "duration" : 14,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "10"
   },
   "pyco" : {
@@ -148,7 +148,7 @@
     "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"311.compression-0-input\",\"output\":\"311.compression-0-output\"},\"object\":{\"key\":\"video_x10m.mp4\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
     "duration" : 815,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "16"
   },
   "pyth" : {
@@ -159,7 +159,7 @@
     "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
     "memory"  : 1024,
     "duration" : 21,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "12"
   },
   "pyvp" : {
@@ -170,7 +170,7 @@
     "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"watermark\":\"http://172.18.0.1:8000/watermark.jpg\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
     "memory"  : 2048,
     "duration" : 3052,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "13"
   },
   "pyup" : {
@@ -192,7 +192,7 @@
     "payload" : "{\"bucket\":{\"bucket\":\"{{MINIO_BUCKET}}\",\"input\":\"120.uploader-0-input\",\"output\":\"120.uploader-0-output\"},\"object\":{\"key\":\"1.4.0.zip\"},\"MINIO_STORAGE_CONNECTION_URL\":\"{{MINIO_ADDRESS}}\",\"MINIO_STORAGE_ACCESS_KEY\":\"{{MINIO_ACCESS_KEY}}\",\"MINIO_STORAGE_SECRET_KEY\":\"{{MINIO_SECRET_KEY}}\"}",
     "memory"  : 256,
     "duration" : 300,
-    "hydraSandbox" : "isolate",
+    "hydraSandbox" : "process",
     "svmId" : "17"
   },
 
