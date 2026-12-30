@@ -6,7 +6,7 @@
       "entryPoint" : "Hello",
       "payload" : "{\"name\":\"simao\"}",
       "memory"  : 512,
-      "duration" : 5
+      "duration" : 4
     },
     "jvfh" : {
       "language" : "java",
@@ -15,7 +15,7 @@
       "entryPoint" : "Main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 1024,
-      "duration" : 8
+      "duration" : 4
     },
     "jvcl" : {
       "language" : "java",
@@ -24,7 +24,7 @@
       "entryPoint" : "Main",
       "payload" : "{\"model_url\":\"http://172.18.0.1:8000/tensorflow_inception_graph.pb\",\"labels_url\":\"http://172.18.0.1:8000/imagenet_comp_graph_label_strings.txt\",\"image_url\":\"http://172.18.0.1:8000/eagle.jpg\"}",
       "memory"  : 2048,
-      "duration" : 4430
+      "duration" : 190
     },
     "jvhr" : {
       "language" : "java",
@@ -33,7 +33,7 @@
       "entryPoint" : "Main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 512,
-      "duration" : 7
+      "duration" : 4
     },
     "jvvp" : {
       "language" : "java",
@@ -42,7 +42,7 @@
       "entryPoint" : "Main",
       "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
       "memory"  : 2048,
-      "duration" : 25175
+      "duration" : 1156
     },
   
   
@@ -54,7 +54,7 @@
       "entryPoint" : "main",
       "payload" : "{\"name\":\"rbruno\"}",
       "memory"  : 256,
-      "duration" : 5
+      "duration" : 2
     },
     "pyms" : {
       "language" : "python",
@@ -63,7 +63,7 @@
       "entryPoint" : "main",
       "payload" : "{\"size\":\"100\"}",
       "memory"  : 256,
-      "duration" : 12
+      "duration" : 3
     },
     "pybf" : {
       "language" : "python",
@@ -72,7 +72,7 @@
       "entryPoint" : "main",
       "payload" : "{\"size\":\"100\"}",
       "memory"  : 256,
-      "duration" : 10
+      "duration" : 2
     },
     "pypr" : {
       "language" : "python",
@@ -81,7 +81,7 @@
       "entryPoint" : "main",
       "payload" : "{\"size\":\"10\"}",
       "memory"  : 2048,
-      "duration" : 12
+      "duration" : 3
     },
     "pydn" : {
       "language" : "python",
@@ -90,7 +90,7 @@
       "entryPoint" : "main",
       "payload" : "{\"fasta_url\":\"http://172.18.0.1:8000/bacillus_subtilis.fasta\"}",
       "memory"  : 2048,
-      "duration" : 27
+      "duration" : 3
     },
     "pyds" : {
       "language" : "python",
@@ -108,7 +108,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/template.html\",\"username\":\"rbruno\",\"nsize\":\"10\"}",
       "memory"  : 1024,
-      "duration" : 14
+      "duration" : 7
     },
     "pyco" : {
       "language" : "python",
@@ -117,7 +117,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/video.mp4\"}",
       "memory"  : 2048,
-      "duration" : 61
+      "duration" : 74
     },
     "pycs" : {
       "language" : "python",
@@ -135,7 +135,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 1024,
-      "duration" : 21
+      "duration" : 15
     },
     "pyvp" : {
       "language" : "python",
@@ -144,7 +144,7 @@
       "entryPoint" : "main",
       "payload" : "{\"video\":\"http://172.18.0.1:8000/video.mp4\",\"ffmpeg\":\"http://172.18.0.1:8000/ffmpeg\"}",
       "memory"  : 2048,
-      "duration" : 3052
+      "duration" : 498
     },
     "pyup" : {
       "language" : "python",
@@ -153,7 +153,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 1024,
-      "duration" : 15
+      "duration" : 6
     },
     "pyus" : {
       "language" : "python",
@@ -174,7 +174,7 @@
       "entryPoint" : "main",
       "payload" : "{\"name\":\"simao\"}",
       "memory"  : 256,
-      "duration" : 5
+      "duration" : 2
     },
     "jsdh" : {
       "language" : "javascript",
@@ -183,7 +183,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/template.html\",\"username\":\"rbruno\",\"nsize\":\"10\"}",
       "memory"  : 256,
-      "duration" : 6
+      "duration" : 2
     },
     "jsth" : {
       "language" : "javascript",
@@ -201,7 +201,7 @@
       "entryPoint" : "main",
       "payload" : "{\"url\":\"http://172.18.0.1:8000/snap.png\"}",
       "memory"  : 512,
-      "duration" : 9
+      "duration" : 4
     },
     "jsus" : {
       "language" : "javascript",
